@@ -8,6 +8,7 @@ education:
   ]
 
 
+
 fields_of_interests:
   [
     "Data Science",
@@ -15,12 +16,16 @@ fields_of_interests:
     "Software Engineering",
     "Finance",
   ]
+
+
+  
 technical_background:
   [
     "Data Scientist"
     "Analyst at Physics Wallah,
     "Management Trainee - BPCL",
   ]
+
   
 currently_learning: ["RAG, Langchain, Research and Innovation in AI"]
 hobbies: ["Singing", "Music", "Sports"]
