@@ -1,5 +1,9 @@
 name: Gavin Bedi
+
+
 located_in: Gurugram, Haryana
+
+
 
 education:
   [
