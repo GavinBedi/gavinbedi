@@ -1,7 +1,6 @@
-
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:5b7c99,100:a8d8d8&height=200&section=header&text=Hello!&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hello!%20I'm%20Gavin&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Scientist%20%7C%20ML%20%26%20Quant%20Enthusiast&descAlignY=58&descSize=20)
 
 ### Let's Connect and have a Chat! 💬
 
@@ -28,7 +27,6 @@ education:
     "Bachelor's in Mechanical Engineering",
     "University: IIT Roorkee"
   ]
-
 fields_of_interests:
   [
     "Quantitative Analysis/Research",
@@ -40,11 +38,10 @@ fields_of_interests:
 technical_background:
   [
     "Data Scientist",
-    "Analyst at Physics wallah",
+    "Analyst at Physics Wallah",
     "Management Trainee - BPCL",
   ]
-
-currently_learning: ["Transformer", "Langchain", "Research and Innovation in AI"]
+currently_learning: ["Transformers", "LangChain", "Research and Innovation in AI"]
 hobbies: ["Singing", "Music", "Sports"]
 ```
 
@@ -53,15 +50,14 @@ hobbies: ["Singing", "Music", "Sports"]
 ### 🚀 Some Tools I Have Used and Learned
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,py,cpp,mysql,scikitlearn,git&perline=13" />
+  <img src="https://skillicons.dev/icons?i=vscode,py,cpp,mysql,scikitlearn,git&perline=6" />
 </p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,r,pandas&perline=13" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,r,pandas&perline=6" />
 </p>
 
----
+<div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:a8d8d8,100:5b7c99&height=150&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=150&section=footer)
 
 </div>
